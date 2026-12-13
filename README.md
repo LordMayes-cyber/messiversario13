@@ -1,13 +1,13 @@
 # Trece meses
 
-Página del mesiversario 13 (14 de diciembre de 2026): un árbol de Navidad que se enciende, 20 fotos y una carta.
+Nuestro segundo diciembre, en trece fotos y una carta.
 
 Sitio: https://lordmayes-cyber.github.io/messiversario13/
 
 ## Cambiar una foto
 
-1. Reemplace `img/N.jpeg` (N va del 1 al 20) sin cambiarle el nombre.
-2. Si esa foto también está en el árbol, reemplace el recorte cuadrado `img/esferas/N.jpeg` (240 × 240). Van en el árbol la 1, 2, 4, 6, 7, 8, 9, 12, 13, 14, 16, 17 y 19.
-3. Cambie el texto de la foto en `index.html`, buscando `data-n="N"`.
+Reemplace `img/N.jpeg` (N va del 1 al 13) sin cambiarle el nombre. El texto de cada foto está en `index.html`, en el `<figcaption>` que sigue a esa imagen.
 
-La carta está en `index.html`, dentro de `<article class="interior">`.
+Las fotos pequeñas redondas son recortes cuadrados de 240 × 240 en `img/caras/`, con el mismo número que la foto. Si cambia una foto, cambie también su recorte.
+
+La carta está en `index.html`, dentro de `class="carta"`.
